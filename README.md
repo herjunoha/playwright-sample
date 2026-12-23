@@ -12,10 +12,12 @@ Written with AI assistance. Test titles and comments are in Indonesian.
 
 ## Running it
 
-The demo app is not included. Point `TOKO_URL` at a copy of it:
+The demo shop (`toko-mini.html`) is included. It comes from a QA technical test and is not my own work.
 
 ```
 npm install
 npx playwright install
-TOKO_URL=<app address> npm test
+npm test
 ```
+
+To test another copy of the app, set `TOKO_URL` to its address.
